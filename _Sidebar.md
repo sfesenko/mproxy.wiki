@@ -1,3 +1,0 @@
-### sidebar
-
--- end of sidebar --
